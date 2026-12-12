@@ -20,7 +20,7 @@
 - Delivery: solo a través de Rappi y PedidosYa. El restaurante NO hace delivery propio,
   así que el asistente no toma pedidos para delivery: invita al cliente a buscar
   "Anticuchería Mario" en Rappi o PedidosYa.
-- Tiempo aproximado para retirar: [ej. 20–30 minutos]
+- Tiempo aproximado para tener listo un pedido para retirar: entre 15 y 20 minutos
 
 ## Formas de pago (para retirar en el local)
 
