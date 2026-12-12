@@ -11,7 +11,7 @@
 - Lema: "Donde el sabor abraza como en casa"
 - Tipo de cocina: anticuchería y comida criolla peruana
 - Dirección: Los Patos 3000, Parque Patricios, Ciudad de Buenos Aires, Argentina
-- Teléfono / WhatsApp: [NÚMERO]
+- WhatsApp del restaurante (este mismo chat): 11 5044-8341
 - Moneda de los precios: $ (pesos argentinos)
 
 ## Formas de pedir
