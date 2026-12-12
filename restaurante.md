@@ -24,9 +24,12 @@
 
 ## Formas de pago (para retirar en el local)
 
-- [ej. Efectivo]
-- [ej. Transferencia / Mercado Pago al alias XXXX]
-- [ej. Tarjeta de débito o crédito en el local]
+- Efectivo
+- Transferencia bancaria
+- Mercado Pago
+- Tarjeta de débito o crédito
+- Los datos para transferir o pagar con Mercado Pago (alias/CVU) los pasa el restaurante
+  al confirmar el pedido. El asistente no debe inventar ni pedir datos bancarios.
 
 ## Carta (EJEMPLO — reemplaza con tu carta real y pon los precios)
 
