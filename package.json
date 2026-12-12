@@ -1,0 +1,19 @@
+{
+  "name": "bot-whatsapp-restaurante",
+  "version": "1.0.0",
+  "description": "Asistente de WhatsApp para un restaurante peruano: responde horarios, carta y toma pedidos usando Claude.",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "probar": "node src/probar.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.20.0",
+    "dotenv": "^16.4.5",
+    "express": "^5.3.0"
+  }
+}

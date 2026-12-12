@@ -1,0 +1,11 @@
+{
+  "_instrucciones": "Horario de atención. Formato 24 h (HH:MM). Usa [] para los días que no abres. Puedes poner varios turnos por día, ej. [[\"12:00\",\"16:00\"],[\"19:00\",\"23:00\"]]. En 'cerrado_fechas' agrega días especiales sin atención (AAAA-MM-DD).",
+  "lunes": [],
+  "martes": [["12:00", "22:00"]],
+  "miercoles": [["12:00", "22:00"]],
+  "jueves": [["12:00", "22:00"]],
+  "viernes": [["12:00", "23:00"]],
+  "sabado": [["12:00", "23:00"]],
+  "domingo": [["12:00", "17:00"]],
+  "cerrado_fechas": ["2026-12-25", "2027-01-01"]
+}
