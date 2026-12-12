@@ -42,14 +42,14 @@ function guardarPedido(pedido) {
 }
 
 function textoPedido(p) {
-  const lineas = p.items.map((i) => `• ${i.cantidad} x ${i.plato} (S/ ${i.precio_unitario})`).join("\n");
+  const lineas = p.items.map((i) => `• ${i.cantidad} x ${i.plato} ($ ${i.precio_unitario})`).join("\n");
   return [
     `🧾 *NUEVO PEDIDO* — ${p.nombre_cliente}`,
     `Cliente: +${p.telefono}`,
     lineas,
     `Modalidad: ${p.modalidad}${p.modalidad === "delivery" ? `\nDirección: ${p.direccion}` : ""}`,
     `Pago: ${p.forma_pago}`,
-    `*Total: S/ ${p.total}*`,
+    `*Total: $ ${p.total}*`,
     p.notas ? `Notas: ${p.notas}` : "",
   ]
     .filter(Boolean)

@@ -48,7 +48,7 @@ function turnosTexto(turnos) {
 }
 
 // Devuelve un texto corto para darle a Claude el contexto de "ahora".
-export function estadoActual(zona = process.env.ZONA_HORARIA || "America/Lima", fecha = new Date()) {
+export function estadoActual(zona = process.env.ZONA_HORARIA || "America/Argentina/Buenos_Aires", fecha = new Date()) {
   const h = cargarHorario();
   const ahora = ahoraEnZona(zona, fecha);
   const turnosHoy = h[DIAS[ahora.diaIdx]] || [];

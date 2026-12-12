@@ -1,9 +1,9 @@
-# Asistente de WhatsApp para el restaurante 🇵🇪
+# Asistente de WhatsApp — Anticuchería Mario 🇵🇪🇦🇷
 
 Bot que responde a tus clientes en WhatsApp usando Claude:
 
 - Dice si el restaurante **está abierto ahora**, el horario, dirección, carta y precios.
-- **Toma pedidos**: ayuda a elegir, pide nombre, recojo o delivery, dirección y forma de pago, muestra el total y pide confirmación.
+- **Toma pedidos**: ayuda a elegir, pide nombre y forma de pago (para retirar; el delivery va por Rappi y PedidosYa), muestra el total y pide confirmación.
 - Cuando el cliente confirma, **te envía el pedido a tu WhatsApp** y lo guarda en `pedidos/pedidos.jsonl`.
 - Si hay una queja, una reserva o algo que no sabe, **te avisa** y deja de responder a ese cliente durante 12 h para que lo atiendas tú.
 
@@ -49,7 +49,7 @@ Te llegan como mensaje al número de `NUMERO_DUENO`. Por las reglas de WhatsApp,
 
 Cuando el bot te pasa a un cliente, deja de responderle 12 h. Para que vuelva a atenderlo antes, escríbele al bot desde tu número:
 ```
-bot 51987654321
+bot 5491123456789
 ```
 
 ## Notas

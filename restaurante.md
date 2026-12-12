@@ -10,9 +10,9 @@
 - Nombre: Anticuchería Mario
 - Lema: "Donde el sabor abraza como en casa"
 - Tipo de cocina: anticuchería y comida criolla peruana
-- Dirección: Los Patos 3000
+- Dirección: Los Patos 3000, Parque Patricios, Ciudad de Buenos Aires, Argentina
 - Teléfono / WhatsApp: [NÚMERO]
-- Moneda de los precios: S/ (soles)
+- Moneda de los precios: $ (pesos argentinos)
 
 ## Formas de pedir
 
@@ -22,36 +22,36 @@
   "Anticuchería Mario" en Rappi o PedidosYa.
 - Tiempo aproximado para retirar: [ej. 20–30 minutos]
 
-## Formas de pago
+## Formas de pago (para retirar en el local)
 
-- Efectivo
-- Yape / Plin al número [NÚMERO]
-- Tarjeta (solo en el local)
+- [ej. Efectivo]
+- [ej. Transferencia / Mercado Pago al alias XXXX]
+- [ej. Tarjeta de débito o crédito en el local]
 
-## Carta (EJEMPLO — reemplaza con tu carta y tus precios reales)
+## Carta (EJEMPLO — reemplaza con tu carta real y pon los precios)
 
 ### Anticuchos y parrilla
-- Anticuchos de corazón (2 palitos) con papa y choclo — S/ 20
-- Anticuchos de corazón (3 palitos) con papa y choclo — S/ 28
-- Rachi — S/ 22
-- Pancita — S/ 20
-- Mollejitas a la parrilla — S/ 24
-- Plato mixto (anticucho, rachi y mollejas) — S/ 35
+- Anticuchos de corazón (2 palitos) con papa y choclo — $ [PRECIO]
+- Anticuchos de corazón (3 palitos) con papa y choclo — $ [PRECIO]
+- Rachi — $ [PRECIO]
+- Pancita — $ [PRECIO]
+- Mollejitas a la parrilla — $ [PRECIO]
+- Plato mixto (anticucho, rachi y mollejas) — $ [PRECIO]
 
 ### Acompañamientos
-- Papas doradas — S/ 8
-- Choclo con queso — S/ 10
-- Porción de cremas extra (ají, huacatay, rocoto) — S/ 2
+- Papas doradas — $ [PRECIO]
+- Choclo con queso — $ [PRECIO]
+- Porción de cremas extra (ají, huacatay, rocoto) — $ [PRECIO]
 
 ### Bebidas
-- Chicha morada (jarra 1 L) — S/ 15
-- Inca Kola / Coca-Cola 500 ml — S/ 5
-- Cerveza — S/ 10
+- Chicha morada (jarra 1 L) — $ [PRECIO]
+- Inca Kola / Coca-Cola 500 ml — $ [PRECIO]
+- Cerveza — $ [PRECIO]
 
 ### Postres
-- Picarones con miel de chancaca (porción) — S/ 14
-- Mazamorra morada — S/ 10
-- Arroz con leche — S/ 10
+- Picarones con miel de chancaca (porción) — $ [PRECIO]
+- Mazamorra morada — $ [PRECIO]
+- Arroz con leche — $ [PRECIO]
 
 ## Notas y preguntas frecuentes
 
