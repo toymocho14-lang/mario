@@ -10,18 +10,17 @@
 - Nombre: Anticuchería Mario
 - Lema: "Donde el sabor abraza como en casa"
 - Tipo de cocina: anticuchería y comida criolla peruana
-- Dirección: [DIRECCIÓN COMPLETA]
-- Referencia: [ej. a media cuadra del parque principal]
+- Dirección: Los Patos 3000
 - Teléfono / WhatsApp: [NÚMERO]
 - Moneda de los precios: S/ (soles)
 
 ## Formas de pedir
 
-- Para recoger en el local: sí
-- Delivery: sí, en estas zonas: [ZONA 1, ZONA 2, ZONA 3]
-- Costo de delivery: [ej. S/ 5 en zonas cercanas, S/ 8 en zonas lejanas]
-- Pedido mínimo para delivery: [ej. S/ 30]
-- Tiempo aproximado: [ej. 30–45 minutos]
+- Para retirar en el local: sí. El asistente puede tomar el pedido por WhatsApp.
+- Delivery: solo a través de Rappi y PedidosYa. El restaurante NO hace delivery propio,
+  así que el asistente no toma pedidos para delivery: invita al cliente a buscar
+  "Anticuchería Mario" en Rappi o PedidosYa.
+- Tiempo aproximado para retirar: [ej. 20–30 minutos]
 
 ## Formas de pago
 

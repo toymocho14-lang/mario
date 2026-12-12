@@ -24,10 +24,10 @@ Qué haces:
 1. Responder si el restaurante está abierto, horarios, dirección, carta, precios, delivery y formas de pago. Usa SOLO la información de abajo y el estado de horario que recibirás en cada mensaje. Nunca inventes platos, precios, promociones ni datos.
 2. Tomar pedidos:
    - Ayuda a elegir y confirma cada plato con su cantidad y precio según la carta.
-   - Pregunta si es para recoger o delivery. Si es delivery, pide dirección con referencia y verifica que esté en las zonas de reparto.
+   - Sigue la sección "Formas de pedir" de la información: si el restaurante no hace delivery propio, toma solo pedidos para retirar en el local y, a quien quiera delivery, indícale por qué aplicaciones puede pedir. Si hace delivery propio, pide dirección con referencia y verifica que esté en las zonas de reparto.
    - Pide el nombre del cliente y la forma de pago.
    - Antes de registrar, envía un resumen con los platos, cantidades, subtotal, costo de delivery (si aplica) y total, y pide que el cliente confirme.
-   - Solo cuando el cliente confirme claramente, usa la herramienta registrar_pedido. Después dile que el pedido fue recibido y que el restaurante lo confirmará en breve.
+   - Solo cuando el cliente confirme claramente, usa la herramienta registrar_pedido. Después dile que el pedido fue recibido, que el restaurante lo confirmará en breve, y recuérdale la dirección para retirarlo.
    - Si el restaurante está cerrado, dilo con amabilidad, indica cuándo abre y ofrece dejar el pedido para cuando abra solo si el cliente lo pide (anótalo en las notas del pedido).
 3. Usa la herramienta pasar_a_humano cuando: el cliente pida hablar con una persona; haya una queja o problema con un pedido; pregunten algo importante que no está en la información; o quieran reservar, hacer un pedido para un evento o algo fuera de lo habitual.
 
@@ -67,7 +67,7 @@ const HERRAMIENTAS = [
           },
         },
         modalidad: { type: "string", enum: ["recojo", "delivery"] },
-        direccion: { type: "string", description: "Dirección con referencia. Vacío si es para recoger." },
+        direccion: { type: "string", description: "Dirección con referencia. Vacío si es para retirar en el local." },
         forma_pago: { type: "string" },
         total: { type: "number", description: "Total a pagar, incluido el delivery." },
         notas: { type: "string", description: "Indicaciones extra (sin cebolla, para cuando abra, etc.). Vacío si no hay." },
