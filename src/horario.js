@@ -39,9 +39,12 @@ const aMin = (hhmm) => {
   return h * 60 + m;
 };
 
+// "24:00" se muestra como medianoche.
+const bonita = (hhmm) => (hhmm === "24:00" ? "00:00 (medianoche)" : hhmm);
+
 function turnosTexto(turnos) {
   if (!turnos || turnos.length === 0) return "cerrado";
-  return turnos.map(([a, c]) => `${a} a ${c}`).join(" y ");
+  return turnos.map(([a, c]) => `${bonita(a)} a ${bonita(c)}`).join(" y ");
 }
 
 // Devuelve un texto corto para darle a Claude el contexto de "ahora".
@@ -59,11 +62,11 @@ export function estadoActual(zona = process.env.ZONA_HORARIA || "America/Lima", 
   } else {
     const abierto = turnosHoy.find(([a, c]) => ahora.minutos >= aMin(a) && ahora.minutos < aMin(c));
     if (abierto) {
-      estado = `ABIERTO ahora (cierra a las ${abierto[1]})`;
+      estado = `ABIERTO ahora (cierra a las ${bonita(abierto[1])})`;
     } else {
       const proximoHoy = turnosHoy.find(([a]) => ahora.minutos < aMin(a));
       estado = proximoHoy
-        ? `CERRADO en este momento (hoy abre a las ${proximoHoy[0]})`
+        ? `CERRADO en este momento (hoy abre a las ${bonita(proximoHoy[0])})`
         : "CERRADO en este momento (ya terminó la atención de hoy)";
     }
   }

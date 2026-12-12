@@ -7,7 +7,9 @@
 
 ## Datos generales
 
-- Nombre: [NOMBRE DEL RESTAURANTE]
+- Nombre: Anticuchería Mario
+- Lema: "Donde el sabor abraza como en casa"
+- Tipo de cocina: anticuchería y comida criolla peruana
 - Dirección: [DIRECCIÓN COMPLETA]
 - Referencia: [ej. a media cuadra del parque principal]
 - Teléfono / WhatsApp: [NÚMERO]
@@ -29,35 +31,28 @@
 
 ## Carta (EJEMPLO — reemplaza con tu carta y tus precios reales)
 
-### Entradas
-- Causa limeña de pollo — S/ 18
-- Papa a la huancaína — S/ 15
-- Anticuchos de corazón (2 palitos) — S/ 20
+### Anticuchos y parrilla
+- Anticuchos de corazón (2 palitos) con papa y choclo — S/ 20
+- Anticuchos de corazón (3 palitos) con papa y choclo — S/ 28
+- Rachi — S/ 22
+- Pancita — S/ 20
+- Mollejitas a la parrilla — S/ 24
+- Plato mixto (anticucho, rachi y mollejas) — S/ 35
 
-### Pescados y mariscos
-- Ceviche clásico — S/ 32
-- Ceviche mixto — S/ 38
-- Leche de tigre — S/ 18
-- Jalea mixta — S/ 42
-- Arroz con mariscos — S/ 36
-
-### Platos de fondo
-- Lomo saltado — S/ 35
-- Ají de gallina — S/ 28
-- Seco de res con frejoles — S/ 32
-- Tallarines verdes con bistec — S/ 33
-- Pollo a la brasa (1/4) con papas y ensalada — S/ 22
+### Acompañamientos
+- Papas doradas — S/ 8
+- Choclo con queso — S/ 10
+- Porción de cremas extra (ají, huacatay, rocoto) — S/ 2
 
 ### Bebidas
 - Chicha morada (jarra 1 L) — S/ 15
-- Maracuyá (jarra 1 L) — S/ 15
 - Inca Kola / Coca-Cola 500 ml — S/ 5
-- Pisco sour — S/ 20
+- Cerveza — S/ 10
 
 ### Postres
-- Suspiro a la limeña — S/ 12
+- Picarones con miel de chancaca (porción) — S/ 14
 - Mazamorra morada — S/ 10
-- Picarones (porción) — S/ 14
+- Arroz con leche — S/ 10
 
 ## Notas y preguntas frecuentes
 
